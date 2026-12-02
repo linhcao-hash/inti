@@ -2,31 +2,46 @@
 <html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CN48E3FM1C"></script>
 <script>
-    window.dataLayer = window.dataLayer || [];    
+    window.dataLayer = window.dataLayer || [];
     function gtag() {
         dataLayer.push(arguments);
-    }    
-    gtag('js', new Date());    
+    }
+    gtag('js', new Date());
     gtag('config', 'G-CN48E3FM1C');
 </script>
 
 <body style="font-family: sans-serif">
-    <h1>Inti: Google Ads </h1>
+    <h1>Inti: Multiswap Test (Zoe + GG Ads)</h1>
     <ul>
         <li>Environment: Staging</li>
         <li>Account: Staging</li>
-        <li>Company: Staging Zoe </li>    </ul>    <button><a href="index.html">Back</a></button>
-    <h4>Website pool - 1 number</h4>
-    <p>(405)-992-9232</p>
-    <p>Swap target: 4 0 5 9 9 2 9 2 3 2</p>
+        <li>Companies: Staging Zoe &amp; Regression GG Ads</li>
+    </ul>
+    <button><a href="index.html">Back</a></button>
 
-    <h4>TC_SWAP_06: Domestic Formats & tel: Link</h4>
+    <h4>TC_SWAP_09 &amp; TC_SWAP_10: Multiswap Targets</h4>
+    <div id="multiswap-targets" style="border: 1px solid #ccc; padding: 12px; margin-bottom: 16px;">
+        <h5>1. Company: Staging Zoe (Target: 405-992-9232)</h5>
+        <p>Zoe Format 1: (405) 992-9232</p>
+        <p>Zoe Format 2: 405-992-9232</p>
+        <p>Zoe tel link: <a id="zoe-tel" href="tel:+14059929232">Call (405) 992-9232</a></p>
+
+        <hr>
+
+        <h5>2. Company: Regression GG Ads (Target: 405-998-2993)</h5>
+        <p>GG Ads Format 1: (405) 998-2993</p>
+        <p>GG Ads Format 2: 405-998-2993</p>
+        <p>GG Ads tel link: <a id="ggads-tel" href="tel:+14059982993">Call (405) 998-2993</a></p>
+    </div>
+
+    <h4>TC_SWAP_06: Domestic Formats &amp; tel: Link</h4>
     <div id="tc06-domestic">
         <p>Format 1: (405) 992-9232</p>
         <p>Format 2: 405-992-9232</p>
         <p>Format 3: 405.992.9232</p>
         <p>Link tel: <a id="tc06-tel" href="tel:+14059929232">Call (405) 992-9232</a></p>
     </div>
+
     <h4>Custom Forms</h4>
     <h4>CallRail Custom Form</h4>
     <div id="cr-form-FOR01a11a306f4e770f9de619337c87128a"></div>
@@ -44,14 +59,19 @@
             });
         }
     </script>
-   <script type="text/javascript" src="//js.staging-callrail.com/companies/312478197/d2c424f54e8d6ab8219c/12/swap.js"></script> 
-   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55KSCXSL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
+    <!-- DÁN THẺ SCRIPT MULTISWAP CỦA BẠN VÀO ĐÂY (Lấy trong Integrations -> JavaScript Snippet ở Account-level / Multiswap) -->
+    <!-- Ví dụ: <script type="text/javascript" src="//js.staging-callrail.com/group/.../swap.js"></script> -->
+
+    <!-- Thẻ swap.js đơn lẻ của Staging Zoe (Giữ lại khi test TC_SWAP_10, comment lại nếu chỉ test riêng Multiswap ở TC_SWAP_09) -->
+    <script type="text/javascript" src="//js.staging-callrail.com/companies/312478197/d2c424f54e8d6ab8219c/12/swap.js"></script>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55KSCXSL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
 </body>
 
 </html>
