@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CN48E3FM1C"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-CN48E3FM1C');
+</script>
+
+<body style="font-family: sans-serif">
+    <h1>Inti: Multiswap Test (Zoe + GG Ads)</h1>
+    <ul>
+        <li>Environment: Staging</li>
+        <li>Account: Staging</li>
+        <li>Companies: Staging Zoe &amp; Regression GG Ads</li>
+    </ul>
+    <button><a href="index.html">Back</a></button>
+
+    <h4>TC_SWAP_08: Australia (+61) Number Formats &amp; tel: Link</h4>
+    <div id="tc08-au">
+    <p>AU Intl format: +61 3 9894 8649</p>
+    <p>AU Local format (leading 0): 03 9894 8649</p>
+    <p>AU Parentheses format: (03) 9894 8649</p>
+    <p>AU Compact local: 0398948649</p>
+    <p>AU Link tel: <a id="tc08-tel" href="tel:+61398948649">Call (03) 9894 8649</a></p>
+    </div>
+
+    <h4>Custom Forms</h4>
+    <h4>CallRail Custom Form</h4>
+    <div id="cr-form-FOR01a11a306f4e770f9de619337c87128a"></div>
+    <h4>Typeform External Form</h4>
+    <div data-tf-live="01KFFB7TKCY5TFGC4ZCE81JRYK" data-tf-on-submit="submit"></div>
+    <script src="//embed.typeform.com/next/embed.js"></script>
+    <script>
+        function submit({
+            formId,
+            responseId
+        }) {
+            CallTrkSwap.typeformSubmit({
+                formId,
+                responseId
+            });
+        }
+    </script>
+
+    <!-- DÁN THẺ SCRIPT MULTISWAP CỦA BẠN VÀO ĐÂY (Lấy trong Integrations -> JavaScript Snippet ở Account-level / Multiswap) -->
+    <!-- Ví dụ: <script type="text/javascript" src="//js.staging-callrail.com/group/.../swap.js"></script> -->
+
+    <script type="text/javascript" src="//swappy.hyrule-circuit.eks.qa-callrail.com/companies/705561762/8fc56239b498f2b3edc7/12/swap.js"></script> 
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55KSCXSL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+</body>
+
+</html>
